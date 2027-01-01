@@ -1,0 +1,52 @@
+{
+    "title": "Divoom Pixoo 64",
+    "config": {
+        "step": {
+            "user": {
+                "title": "Automatikoki aurkitutako gailuak",
+                "description": "Hautatu zerrendan aurkitutako Pixoo 64 gailuetako bat, edo hautatu 'IP eskuz' gailuaren IP helbidea eskuz sartzeko.",
+                "data": {
+                    "selector": "Hautatu konfiguratu nahi duzun gailua"
+                }
+            },
+            "config": {
+                "title": "Konfiguratu zure Pixoo gailu berria",
+                "description": "Sartu zure Pixoo gailuaren IP helbidea.",
+                "data": {
+                    "ip_address": "Gailuaren IP helbidea",
+                    "scan_interval": "Eskaneatze-tartea (segundotan)",
+                    "pages_data": "Orrien zerrenda JSON formatuan"
+                }
+            }
+        },
+        "abort": {
+            "already_configured": "ID hori duen gailu bat gehitu da dagoeneko.",
+            "not_supported": "Barkatu, gailu hau ez da bateragarria."
+        },
+        "error": {
+            "connection": "Ezin izan da zure gailura konektatu datu horiekin (IP). Tarteka gertatzen den arazo bat izan daiteke, edo baliteke datuak okerrak izatea.",
+            "already_configured": "IP helbide hori duen beste gailu bat gehitu da dagoeneko."
+        }
+    },
+    "options": {
+        "step": {
+            "config": {
+                "title": "Konfiguratu zure Pixoo gailua",
+                "description": "Eguneratu lehendik duzun Pixoo gailua",
+                "data": {
+                    "ip_address": "Gailuaren IP helbidea",
+                    "scan_interval": "Eskaneatze-tartea (segundotan)",
+                    "pages_data": "Orrien zerrenda YAML formatuan"
+                }
+            }
+        },
+        "abort": {
+            "already_configured": "ID hori duen gailu bat gehitu da dagoeneko.",
+            "not_supported": "Barkatu, gailu hau ez da bateragarria."
+        },
+        "error": {
+            "connection": "Ezin izan da zure gailura konektatu datu horiekin (IP). Tarteka gertatzen den arazo bat izan daiteke, edo baliteke datuak okerrak izatea.",
+            "already_configured": "IP helbide hori duen beste gailu bat gehitu da dagoeneko."
+        }
+    }
+}
