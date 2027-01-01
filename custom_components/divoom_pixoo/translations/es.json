@@ -1,0 +1,52 @@
+{
+    "title": "Divoom Pixoo 64",
+    "config": {
+        "step": {
+            "user": {
+                "title": "Dispositivos detectados automáticamente",
+                "description": "Selecciona un dispositivo Pixoo 64 detectado de la lista o selecciona 'IP manual' para introducir manualmente la IP del dispositivo.",
+                "data": {
+                    "selector": "Selecciona el dispositivo que quieres configurar"
+                }
+            },
+            "config": {
+                "title": "Configura tu nuevo dispositivo Pixoo",
+                "description": "Introduce la dirección IP de tu dispositivo Pixoo.",
+                "data": {
+                    "ip_address": "Dirección IP del dispositivo",
+                    "scan_interval": "Intervalo de escaneo (en segundos)",
+                    "pages_data": "Lista de páginas en JSON"
+                }
+            }
+        },
+        "abort": {
+            "already_configured": "Ya se ha añadido un dispositivo con ese ID.",
+            "not_supported": "Lo sentimos, este dispositivo no es compatible."
+        },
+        "error": {
+            "connection": "No se ha podido conectar con tu dispositivo con esos datos (IP). Puede ser un problema intermitente o que los datos sean incorrectos.",
+            "already_configured": "Ya se ha añadido otro dispositivo con esta dirección IP."
+        }
+    },
+    "options": {
+        "step": {
+            "config": {
+                "title": "Configura tu dispositivo Pixoo",
+                "description": "Actualiza tu dispositivo Pixoo existente",
+                "data": {
+                    "ip_address": "Dirección IP del dispositivo",
+                    "scan_interval": "Intervalo de escaneo (en segundos)",
+                    "pages_data": "Lista de páginas en YAML"
+                }
+            }
+        },
+        "abort": {
+            "already_configured": "Ya se ha añadido un dispositivo con ese ID.",
+            "not_supported": "Lo sentimos, este dispositivo no es compatible."
+        },
+        "error": {
+            "connection": "No se ha podido conectar con tu dispositivo con esos datos (IP). Puede ser un problema intermitente o que los datos sean incorrectos.",
+            "already_configured": "Ya se ha añadido otro dispositivo con esta dirección IP."
+        }
+    }
+}
